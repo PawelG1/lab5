@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Yo-Yo",
+    "desc": "Some Desc",
+    "price": 789.99,
+    "id": 100,
+    "time": "2026-11-03T14:59:41.299Z"
+  },
+  {
+    "name": "Tank",
+    "desc": "A remote controlled tank Desc",
+    "price": 90.99,
+    "id": 101,
+    "time": "2026-11-03T14:59:44.919Z"
+  }
+]
